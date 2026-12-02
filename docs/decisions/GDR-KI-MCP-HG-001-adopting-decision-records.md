@@ -1,10 +1,10 @@
 ---
-id: GDR-KI-MCP-HG-001
+ki-id: GDR-KI-MCP-HG-001
 title: 'Adopting Decision Records'
 date: 2026-09-26
-status: current
-decision_type: governance
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/gdr
+ki-status: current
+ki-decision-type: governance
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/gdr
 ---
 
 # GDR-KI-MCP-HG-001: Adopting Decision Records
