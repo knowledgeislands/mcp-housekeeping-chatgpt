@@ -487,9 +487,10 @@ lines.on('line', (line) => {
   if (message.method === 'initialize') console.log(JSON.stringify({ id: message.id, result: {} }))
 })
 `)
-    const transport = await StdioClient.start({ requestTimeoutMs: 200 })
+    // Long enough for a cold Node start to answer initialize on a loaded machine.
+    const transport = await StdioClient.start({ requestTimeoutMs: 2_000 })
     await expect(transport.request('thread/list', {})).rejects.toThrow(
-      'codex app-server did not answer thread/list within 200 ms'
+      'codex app-server did not answer thread/list within 2000 ms'
     )
     await transport.close()
   })
