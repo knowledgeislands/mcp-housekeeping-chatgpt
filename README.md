@@ -1,5 +1,8 @@
 # mcp-housekeeping-chatgpt
 
+> [!WARNING]
+> **Retired and archived on 27 December 2026.** This MCP server is no longer maintained or installed: it was not called once in the thirty days before retirement, and the Knowledge Islands backpack skills no longer depend on it. The repository is archived read-only on GitHub and kept for reference only; it was never published to a package registry.
+
 Read-only MCP adapter for the ChatGPT product family: the installed ChatGPT store and repository-scoped Codex sessions.
 
 It exposes `discover`, `list`, `read`, and `checkpoint` operations for the physical store set by `MCP_HOUSEKEEPING_CHATGPT_PATH`. Local `*.data` records are treated as opaque bytes: the adapter preserves their identities, paths, timestamps, sizes, hashes, and selected record bytes without decoding or mutating them.
